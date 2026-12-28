@@ -4,43 +4,48 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
+<meta name="description" content="Trusted Specific Intelligence: a bring-your-own-harness platform that trains specialist agents on your work, builds a curated knowledge base from your systems, and leaves you with a private model you own — inside your perimeter."/>
 <link rel="icon" href="data:,"/>
 <title>Trusted Specific Intelligence — Agent Workforce & Company Knowledge</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#f6f7f8; --bg2:#ffffff; --ink:#101828; --ink2:#344054; --muted:#667085; --line:#d0d5dd; --line2:#eaecf0;
   --accent:#0f766e; --accent2:#0b4f4a; --accent-soft:#e6f4f1; --amber:#b54708; --amber-soft:#fffaeb;
   --navy:#0c1a2e; --navy2:#13233d; --code:#0c1a2e; --radius:18px;
   --shadow:0 12px 32px rgba(16,24,40,.08);
+  --serif:ui-serif,"Iowan Old","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,"Liberation Mono",monospace;
 }
 @media (prefers-color-scheme: dark){
   :root{ --bg:#0b0f14; --bg2:#111827; --ink:#f2f4f7; --ink2:#d0d5dd; --muted:#98a2b3; --line:#2a3441; --line2:#1e2936; --accent:#2dd4bf; --accent2:#5eead4; --accent-soft:#0f2e2a; --amber:#fdb022; --amber-soft:#2a2106; --navy:#e6edf5; --code:#0a1626; --shadow:0 12px 32px rgba(0,0,0,.35);}
 }
 *{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit} button,[role="button"]{min-height:44px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
+section{scroll-margin-top:84px}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line2)}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.mark{width:44px;height:38px;flex:0 0 44px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:11px;letter-spacing:0;overflow:hidden}
+.mark{width:44px;height:38px;flex:0 0 44px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:11px;letter-spacing:0;overflow:hidden}
 @media(max-width:640px){.brand>span>span{display:none}.brand>span:not(.mark) b{font-size:14px}.topbar-in .btn{padding:9px 13px;font-size:13px;white-space:nowrap}}
 @media(prefers-color-scheme:dark){.mark{background:#e6edf5;color:#0b0f14}}
 .brand>span:not(.mark) b{font-size:15px;line-height:1.1;display:block} .brand>span:not(.mark)>span{font-size:12px;color:var(--muted);display:block}
-.nav{display:none;gap:22px;font-size:14px;color:var(--ink2)} .nav a{text-decoration:none} .nav a:hover{color:var(--accent)}
-@media(min-width:900px){.nav{display:flex}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;min-height:44px}
+.nav{display:none;gap:20px;font-size:14px;color:var(--ink2)} .nav a{text-decoration:none} .nav a:hover{color:var(--accent)}
+@media(min-width:1020px){.nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;min-height:44px;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(16,24,40,.10)}
 .btn.primary{background:var(--ink);color:var(--bg2);border-color:var(--ink)} .btn.teal{background:var(--accent);border-color:var(--accent);color:#fff}
 @media(prefers-color-scheme:dark){.btn.primary{background:#f2f4f7;color:#0b0f14;border-color:#f2f4f7}}
-.hero{padding:56px 0 28px}
+.hero{padding:64px 0 32px}
 .hero-grid{display:grid;gap:36px}
 @media(min-width:960px){.hero-grid{grid-template-columns:1.08fr .92fr;align-items:start}}
-.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent);display:flex;align-items:center;gap:8px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--accent);display:flex;align-items:center;gap:8px}
 .eyebrow::before{content:"";width:22px;height:1px;background:var(--accent);display:inline-block}
-h1{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:clamp(2.4rem,6vw,4.3rem);line-height:.98;letter-spacing:-.02em;margin:16px 0 18px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,6vw,4.3rem);line-height:.98;letter-spacing:-.02em;margin:16px 0 18px}
 h1 em{font-style:normal;color:var(--accent)}
 .lede{font-size:18px;color:var(--ink2);max-width:620px}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 18px}
@@ -49,27 +54,55 @@ h1 em{font-style:normal;color:var(--accent)}
 /* diagram card */
 .diagram{background:var(--bg2);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
 .diagram-head{padding:16px 18px;border-bottom:1px solid var(--line2);display:flex;justify-content:space-between;align-items:center}
-.diagram-head b{font-size:13px} .pill{font-family:"IBM Plex Mono",monospace;font-size:11px;padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent2);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+.diagram-head b{font-size:13px} .pill{font-family:var(--mono);font-size:11px;padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent2);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
 @media(prefers-color-scheme:dark){.pill{color:var(--accent)}}
 .diagram-body{padding:18px}
 .stack{display:grid;gap:10px}
 .layer{border:1px solid var(--line2);border-radius:14px;padding:14px 14px 12px;background:var(--bg)}
 .layer h4{margin:0 0 4px;font-size:14px} .layer p{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
 .layer.accent{border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--accent-soft)}
-.arrow{text-align:center;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1}
+.arrow{text-align:center;color:var(--muted);font-family:var(--mono);font-size:12px;line-height:1}
 .diagram-foot{padding:14px 18px;border-top:1px solid var(--line2);font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
 .diagram-foot span{border:1px solid var(--line2);border-radius:999px;padding:4px 9px;background:var(--bg)}
 /* sections */
-section{padding:56px 0}
+section{padding:60px 0}
 .sec-head{max-width:720px;margin-bottom:28px}
-.sec-num{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
-h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.05;letter-spacing:-.02em;margin:8px 0 10px;font-weight:600}
+.sec-num{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted)}
+h2{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.05;letter-spacing:-.02em;margin:8px 0 10px;font-weight:600}
 .sec-head p{color:var(--ink2);font-size:16.5px;margin:0}
-.problem{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.band{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .problem-grid{display:grid;gap:0}
 @media(min-width:860px){.problem-grid{grid-template-columns:repeat(3,1fr)}}
-.problem-item{padding:22px 20px;border-top:1px solid var(--line2)} @media(min-width:860px){.problem-item{border-top:none;border-left:1px solid var(--line2)}.problem-item:first-child{border-left:none}}
+.problem-item{padding:26px 20px;border-top:1px solid var(--line2)} @media(min-width:860px){.problem-item{border-top:none;border-left:1px solid var(--line2)}.problem-item:first-child{border-left:none}}
 .problem-item h3{margin:0 0 8px;font-size:16px} .problem-item p{margin:0;color:var(--muted);font-size:14.5px}
+/* architecture */
+.arch{border:1px solid var(--line);border-radius:22px;background:var(--bg2);box-shadow:var(--shadow);padding:20px}
+.arch-out{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px}
+.arch-zone-label{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--muted);display:flex;align-items:center;gap:8px}
+.arch-node{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--bg)}
+.arch-node h4{margin:0 0 4px;font-size:15px} .arch-node p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.55}
+.arch-node .tag{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:999px;background:var(--amber-soft);color:var(--amber);border:1px solid color-mix(in srgb,var(--amber) 30%,transparent)}
+.arch-node.frontier{border-style:dashed;flex:1 1 320px}
+.arch-cross{display:flex;align-items:center;gap:12px;padding:12px 4px;color:var(--muted);font-family:var(--mono);font-size:12px}
+.arch-cross .glyph{font-size:16px;color:var(--accent)}
+.arch-cross .rule{flex:1;border-top:1px dashed var(--line)}
+.arch-perim{border:2px dashed color-mix(in srgb,var(--accent) 55%,var(--line));border-radius:18px;padding:18px;background:color-mix(in srgb,var(--accent-soft) 45%,var(--bg2))}
+.arch-perim-label{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--accent2);margin-bottom:14px}
+@media(prefers-color-scheme:dark){.arch-perim-label{color:var(--accent)}}
+.arch-row{display:grid;gap:10px}
+@media(min-width:900px){.arch-row.cols3{grid-template-columns:1fr 1fr 1fr}.arch-row.cols2{grid-template-columns:1.35fr 1fr}}
+.arch-node.core{background:var(--bg2)}
+.arch-node.core.accented{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--accent-soft)}
+.src-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.src-list span{font-size:12px;border:1px solid var(--line);background:var(--bg2);padding:4px 9px;border-radius:999px;color:var(--ink2)}
+.flow-arrow{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 4px;color:var(--muted);font-family:var(--mono);font-size:12px;text-align:center}
+.flow-arrow .glyph{color:var(--accent);font-size:15px}
+@media(min-width:900px){.flow-arrow.horizontal{flex-direction:row}.flow-arrow.vertical{flex-direction:column;gap:2px}}
+.trustbar{margin-top:12px;border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:14px;background:var(--bg2);padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.trustbar b{font-size:13.5px} .trustbar span{font-size:13px;color:var(--muted)}
+.flow-legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.flow-legend span{font-family:var(--mono);font-size:11.5px;border:1px solid var(--line2);background:var(--bg);border-radius:999px;padding:5px 10px;color:var(--ink2)}
+.flow-legend b{color:var(--accent);font-weight:600}
 /* loop */
 .loop-wrap{display:grid;gap:20px}
 @media(min-width:900px){.loop-wrap{grid-template-columns:1fr 1fr;align-items:start}}
@@ -84,12 +117,12 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 .loop-detail h3{margin:0 0 8px;font-size:18px} .loop-detail p{color:var(--ink2)} .loop-detail ul{margin:12px 0 0;padding-left:18px;color:var(--ink2);font-size:14.5px}
 /* workforce tabs */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.tab{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:600;font-size:14px;cursor:pointer}
+.tab{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:600;font-size:14px;cursor:pointer;font:inherit;color:var(--ink)}
 .tab.active{background:var(--ink);color:var(--bg2);border-color:var(--ink)}
 .work-panel{background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:grid}
 @media(min-width:860px){.work-panel{grid-template-columns:1.1fr .9fr}}
 .work-main{padding:24px} .work-main h3{margin:0 0 8px;font-size:20px} .work-main p{color:var(--ink2)}
-.kv{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;font-size:14px;margin-top:16px} .kv dt{color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:12px;padding-top:2px} .kv dd{margin:0;color:var(--ink2)}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;font-size:14px;margin-top:16px} .kv dt{color:var(--muted);font-family:var(--mono);font-size:12px;padding-top:2px} .kv dd{margin:0;color:var(--ink2)}
 .work-side{background:var(--bg);border-top:1px solid var(--line2);padding:22px}
 @media(min-width:860px){.work-side{border-top:none;border-left:1px solid var(--line2)}}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
@@ -99,7 +132,7 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 .pipe{display:grid;gap:12px}
 @media(min-width:860px){.pipe{grid-template-columns:repeat(3,1fr)}}
 .pipe-card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px}
-.pipe-card .n{font-family:"IBM Plex Mono",monospace;font-size:28px;color:var(--accent);line-height:1}
+.pipe-card .n{font-family:var(--mono);font-size:28px;color:var(--accent);line-height:1}
 .pipe-card h3{margin:10px 0 8px;font-size:18px} .pipe-card p{color:var(--muted);font-size:14.5px;margin:0}
 .sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .sources span{font-size:13px;border:1px solid var(--line);background:var(--bg2);padding:7px 11px;border-radius:999px}
@@ -109,10 +142,10 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 /* harness */
 .harness-grid{display:grid;gap:20px}
 @media(min-width:920px){.harness-grid{grid-template-columns:1fr 1fr}}
-.codebox{background:var(--code);color:#dbe7f3;border-radius:18px;padding:20px;font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.7;overflow:auto}
+.codebox{background:var(--code);color:#dbe7f3;border-radius:18px;padding:20px;font-family:var(--mono);font-size:13px;line-height:1.7;overflow:auto}
 .codebox .c{color:#7dd3a8} .codebox .k{color:#93c5fd}
 .lifecycle{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
-.lifecycle button{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:9px 13px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;cursor:pointer;font-weight:600}
+.lifecycle button{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:9px 13px;font-family:var(--mono);font-size:12.5px;cursor:pointer;font-weight:600;color:var(--ink)}
 .lifecycle button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 .lifecycle i{color:var(--muted);font-style:normal}
 .deploy{display:grid;gap:12px;margin-top:14px}
@@ -124,7 +157,7 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 .chips span{padding:8px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:13.5px;font-weight:600}
 .method-table{width:100%;border-collapse:collapse;font-size:14px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .method-table th,.method-table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:top}
-.method-table th{font-size:12px;font-family:"IBM Plex Mono",monospace;color:var(--muted);font-weight:500}
+.method-table th{font-size:12px;font-family:var(--mono);color:var(--muted);font-weight:500}
 .method-table tr:last-child td{border-bottom:none}
 .router{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px}
 .router select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;min-height:48px}
@@ -141,12 +174,15 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 .trust-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px}
 .trust-card h3{margin:0 0 8px;font-size:16px;color:#fff} .trust-card p{margin:0;color:#b8c4d6;font-size:14px}
 .trust-banner{margin-top:16px;border:1px dashed rgba(255,255,255,.25);border-radius:14px;padding:16px 18px;font-size:14px;color:#dbe7f3}
-/* workload flow */
-.flow{display:grid;gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2)}
-.flow-row{display:grid;gap:6px;padding:18px 20px;border-bottom:1px solid var(--line2)}
-.flow-row:last-child{border-bottom:none}
-@media(min-width:760px){.flow-row{grid-template-columns:180px 1fr 220px;gap:18px;align-items:start}}
-.flow-row b{font-size:14px} .flow-row p{margin:0;color:var(--muted);font-size:14px} .flow-row em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent)}
+/* workload stepper */
+.stepper{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+@media(min-width:960px){.stepper{grid-template-columns:repeat(5,1fr);gap:0}}
+.stepper li{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 16px 16px}
+@media(min-width:960px){.stepper li{border-radius:0;border-left:none}.stepper li:first-child{border-left:1px solid var(--line);border-radius:16px 0 0 16px}.stepper li:last-child{border-radius:0 16px 16px 0}.stepper li:not(:last-child)::after{content:"›";position:absolute;right:-9px;top:22px;z-index:2;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;line-height:1}}
+.stepper .s-num{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;margin-bottom:10px}
+.stepper b{display:block;font-size:14.5px;margin-bottom:6px}
+.stepper p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.stepper em{display:block;font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--accent);margin-top:12px}
 /* compare */
 .compare{overflow:auto;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
 .compare table{width:100%;border-collapse:collapse;min-width:640px;font-size:14px}
@@ -169,25 +205,28 @@ h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-he
 .timeline{display:grid;gap:0;position:relative}
 .phase{display:grid;gap:8px;padding:22px 0;border-top:1px solid var(--line)}
 @media(min-width:800px){.phase{grid-template-columns:150px 220px 1fr;gap:20px}}
-.phase .days{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--accent);font-weight:600}
+.phase .days{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:600}
 .phase h3{margin:0;font-size:17px} .phase p,.phase li{color:var(--ink2);font-size:14.5px} .phase ul{margin:0;padding-left:18px}
 /* cta */
-.cta{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:22px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:22px;box-shadow:var(--shadow)}
 @media(min-width:860px){.cta{grid-template-columns:1.1fr .9fr}}
 .cta h2{margin-top:0}
+.contact-line{margin-top:18px;padding-top:16px;border-top:1px solid var(--line2);font-size:14.5px;color:var(--ink2)}
+.contact-line a{color:var(--accent);font-weight:600;text-decoration:none} .contact-line a:hover{text-decoration:underline}
 .form{display:grid;gap:10px}
 .form label{font-size:13px;font-weight:600}
 .form input,.form select,.form textarea{width:100%;padding:12px 13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
 .form textarea{min-height:90px;resize:vertical}
 .form-note{font-size:12.5px;color:var(--muted)}
-footer{padding:28px 0 40px;border-top:1px solid var(--line2);color:var(--muted);font-size:13px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+footer{padding:32px 0 44px;border-top:1px solid var(--line2);color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="#top"><span class="mark">TSI</span><span><b>Trusted Specific Intelligence</b><span>by Featur.ai — Concept / POC stage</span></span></a>
-  <nav class="nav"><a href="#loop">The Loop</a><a href="#workforce">Workforce</a><a href="#knowledge">Knowledge</a><a href="#models">Private Models</a><a href="#trust">Trust</a><a href="#plan">90-Day POC</a></nav>
+  <nav class="nav"><a href="#architecture">Architecture</a><a href="#loop">The Loop</a><a href="#workforce">Workforce</a><a href="#knowledge">Knowledge</a><a href="#models">Private Models</a><a href="#trust">Trust</a><a href="#plan">90-Day POC</a></nav>
   <a class="btn primary" href="#contact">Become a design partner</a>
 </div></header>
 
@@ -199,7 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
     <h1>Your agent workforce.<br>Your company knowledge.<br><em>Your private model.</em></h1>
     <p class="lede">Enterprises already have frontier models. What they don't have are agents trained on <strong>their</strong> tasks, grounded in <strong>their</strong> knowledge — and in insurance, finance, and healthcare, they can't send that data to someone else's cloud to get it.</p>
     <p class="lede" style="font-size:16px">Trusted Specific Intelligence closes that gap: a bring-your-own-harness platform that trains specialist agents on your work, builds a curated knowledge base from your systems, and leaves you with a private model you own — inside your perimeter.</p>
-    <div class="hero-ctas"><a class="btn teal" href="#plan">See the 90-day POC plan</a><a class="btn" href="#workforce">Explore the workforce →</a></div>
+    <div class="hero-ctas"><a class="btn teal" href="#architecture">See the architecture</a><a class="btn" href="#plan">See the 90-day POC plan</a></div>
     <p class="hero-note"><strong>Honest stage:</strong> This is a design &amp; proof-of-concept concept under Featur.ai. No customers, revenue, or production claims are made on this page. The plan below is what we propose to build and prove, with audited benchmarks.</p>
   </div>
   <div class="diagram" aria-label="Platform stack diagram">
@@ -217,15 +256,51 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 </div></div>
 
 <!-- PROBLEM -->
-<div class="problem"><div class="wrap"><div class="problem-grid">
+<div class="band"><div class="wrap"><div class="problem-grid">
   <div class="problem-item"><h3>Generic models, specific work</h3><p>A frontier model knows the internet. It doesn't know your claims rubric, your policy wording, or how your reviewers actually decide. Off-the-shelf agents plateau on real company tasks.</p></div>
   <div class="problem-item"><h3>Knowledge is scattered &amp; stale</h3><p>The answer lives across Drive, SharePoint, Snowflake, tickets, and inboxes — conflicting versions included. Search finds documents; it doesn't resolve which one is true.</p></div>
   <div class="problem-item"><h3>Regulated data can't just leave</h3><p>For insurers and banks, “upload everything to our cloud and trust us” is a non-starter. Training, traces, and knowledge have to live inside a perimeter the customer controls.</p></div>
 </div></div></div>
 
+<!-- ARCHITECTURE -->
+<section id="architecture"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">01 — ARCHITECTURE</div><h2>One system.<br>Inside your perimeter.</h2><p>Every component below runs where your data already lives. The only thing that ever crosses the boundary is a request you chose to route out — sent as an API call, never as training data.</p></div>
+
+  <div class="arch" role="img" aria-label="Architecture diagram: data sources feed a company knowledge base inside the customer perimeter; the knowledge base trains a private model; an agent workforce retrieves from the knowledge base and sends traces back; a router sends requests to the private model or, by policy, out to frontier APIs; trust monitors and post-quantum cryptography watch all traffic.">
+    <div class="arch-out">
+      <div class="arch-zone-label">OUTSIDE THE PERIMETER</div>
+      <div class="arch-node frontier"><h4>Frontier APIs</h4><p>The strongest general models available (GPT, Claude class) — used as routed endpoints, teachers, and judges.</p><span class="tag">ROUTED TO · NEVER TRAINED</span></div>
+    </div>
+    <div class="arch-cross"><span class="glyph">⇅</span><span><b>routes to</b> — selected requests only, per router policy · traces still captured inside</span><span class="rule"></span></div>
+
+    <div class="arch-perim">
+      <div class="arch-perim-label">▣ CUSTOMER PERIMETER — DATA, CODE &amp; TRACES STAY INSIDE</div>
+
+      <div class="arch-row cols3">
+        <div class="arch-node core"><h4>Data Sources</h4><p>Where company knowledge already lives — plus the traces your workforce produces.</p>
+          <div class="src-list"><span>Google Drive</span><span>SharePoint</span><span>Amazon S3</span><span>Snowflake</span><span>Databricks</span><span>GitHub</span><span>Azure</span><span>+ Agent traces</span></div>
+        </div>
+        <div class="arch-node core accented"><h4>Company Knowledge Base</h4><p>Sources ingested, curated, and conflict-resolved into auditable summaries — “neural cheat sheets” a reviewer can trace back to the original. Agents query it at runtime through APIs.</p></div>
+        <div class="arch-node core"><h4>Private Model — Yours</h4><p>An open-weight base post-trained on your tasks with GRPO / SFT / LoRA. You own the checkpoint: list it, inspect it, promote it, or download it.</p></div>
+      </div>
+      <div class="flow-arrow"><span class="glyph">→</span><span><b>ingest &amp; curate</b> — sources feed the knowledge base</span><span class="glyph">→</span><span><b>trains</b> — graded tasks &amp; traces become training data for the private model</span></div>
+
+      <div class="arch-row cols2">
+        <div class="arch-node core accented"><h4>Agent Workforce</h4><p>One specialist per job role — document reviewer, support, coding — each defined by its own <b>harness</b>, <b>dataset</b>, and <b>grader</b>. Agents run tasks, call tools, and produce a full trace for every action.</p></div>
+        <div class="arch-node core"><h4>Router</h4><p>Decides per request — by task type, sensitivity, confidence, and cost — whether the <b>private model</b> serves it or a <b>frontier API</b> does. Sensitive traffic never leaves the perimeter.</p></div>
+      </div>
+      <div class="flow-arrow"><span class="glyph">↑</span><span>workforce <b>retrieves from</b> the knowledge base</span><span class="glyph">↓</span><span><b>traces flow back</b> — every run becomes graded training data</span><span class="glyph">⇄</span><span>router serves the workforce from the private model by default</span></div>
+
+      <div class="trustbar"><b>Trust layer — across everything above</b><span><b>Trust Monitors:</b> graders, judges &amp; probes on live traffic</span><span><b>Evidence trail:</b> inputs, retrieved knowledge, tool calls, model, score</span><span><b>PQC:</b> post-quantum cryptography on agent-to-agent &amp; model traffic</span></div>
+    </div>
+
+    <div class="flow-legend"><span><b>retrieves from</b> workforce → knowledge base</span><span><b>trains</b> knowledge base → private model</span><span><b>traces flow back</b> workforce → training data</span><span><b>routes to</b> router → private model / frontier API</span><span><b>watches</b> trust monitors → every live action</span></div>
+  </div>
+</div></section>
+
 <!-- LOOP -->
-<section id="loop"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">01 — THE LOOP</div><h2>Train. Serve. Improve.<br>On your own work.</h2><p>The system gets better because it does your work — every production run becomes graded training data for the next version.</p></div>
+<section id="loop" class="band"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">02 — THE LOOP</div><h2>Train. Serve. Improve.<br>On your own work.</h2><p>The system gets better because it does your work — every production run becomes graded training data for the next version.</p></div>
   <div class="loop-wrap">
     <div class="loop-visual"><h3>The Specific Intelligence loop</h3><p>Select a phase to see what happens inside it.</p>
       <div class="cycle" role="tablist">
@@ -239,8 +314,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 </div></section>
 
 <!-- WORKFORCE -->
-<section id="workforce" style="background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">02 — AGENT WORKFORCE</div><h2>One harness + one dataset<br>per job role.</h2><p>Not one generic copilot. A workforce of specialists — each defined by the harness that runs it, the dataset that teaches it, and the grader that judges it. Eval first, then train, then serve.</p></div>
+<section id="workforce"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">03 — AGENT WORKFORCE</div><h2>One harness + one dataset<br>per job role.</h2><p>Not one generic copilot. A workforce of specialists — each defined by the harness that runs it, the dataset that teaches it, and the grader that judges it. Eval first, then train, then serve.</p></div>
   <div class="tabs" role="tablist">
     <button class="tab active" data-role="doc">Document Reviewer</button>
     <button class="tab" data-role="support">Support Agent</button>
@@ -258,8 +333,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 </div></section>
 
 <!-- KNOWLEDGE -->
-<section id="knowledge"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">03 — COMPANY KNOWLEDGE</div><h2>Remember. Refine. Retrieve.</h2><p>Two pipelines, kept distinct: data becomes <em>training tasks</em> for skill, and data becomes <em>knowledge</em> for grounding. This is the knowledge pipeline.</p></div>
+<section id="knowledge" class="band"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">04 — COMPANY KNOWLEDGE</div><h2>Remember. Refine. Retrieve.</h2><p>Two pipelines, kept distinct: data becomes <em>training tasks</em> for skill, and data becomes <em>knowledge</em> for grounding. This is the knowledge pipeline.</p></div>
   <div class="pipe">
     <div class="pipe-card"><div class="n">R1</div><h3>Remember</h3><p>Ingest the systems where company knowledge already lives — plus the agent traces your workforce produces every day.</p></div>
     <div class="pipe-card"><div class="n">R2</div><h3>Refine</h3><p>An always-on curation swarm extracts concept links, resolves conflicts between sources, builds indexes, and compresses sources into auditable summaries — “neural cheat sheets” a reviewer can trace back to the original.</p></div>
@@ -270,8 +345,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 </div></section>
 
 <!-- HARNESS -->
-<section id="harness" style="background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">04 — YOUR FRAMEWORK</div><h2>Bring your own harness.</h2><p>Your framework <em>is</em> a harness: the code that runs an agent on a task and scores it. Keep your agent code, tools, and prompts — plug into training and serving through one lifecycle.</p></div>
+<section id="harness"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">05 — YOUR FRAMEWORK</div><h2>Bring your own harness.</h2><p>Your framework <em>is</em> a harness: the code that runs an agent on a task and scores it. Keep your agent code, tools, and prompts — plug into training and serving through one lifecycle.</p></div>
   <div class="harness-grid">
     <div>
       <div class="lifecycle" id="lifecycle">
@@ -293,8 +368,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 </div></section>
 
 <!-- MODELS -->
-<section id="models"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">05 — PRIVATE MODELS FROM OPEN WEIGHTS</div><h2>Open weights in.<br>A private model you own, out.</h2><p>You never pretrain, and you never train a closed model. You pick an open-weight base and post-train it on your private data, inside your perimeter.</p></div>
+<section id="models" class="band"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">06 — PRIVATE MODELS FROM OPEN WEIGHTS</div><h2>Open weights in.<br>A private model you own, out.</h2><p>You never pretrain, and you never train a closed model. You pick an open-weight base and post-train it on your private data, inside your perimeter.</p></div>
   <div class="model-grid">
     <div>
       <b style="font-size:14px">Start from an open-weight base</b>
@@ -328,7 +403,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 
 <!-- TRUST -->
 <section id="trust" class="trust"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">06 — TRUST LAYER · THE DIFFERENTIATOR</div><h2>Built for buyers who<br>have to prove it.</h2><p>From the founder's VerGateway / PQWard work: trust isn't a slide at the end. It's monitors on every action, evidence for every decision, and post-quantum cryptography on the traffic in between.</p></div>
+  <div class="sec-head"><div class="sec-num">07 — TRUST LAYER · THE DIFFERENTIATOR</div><h2>Built for buyers who<br>have to prove it.</h2><p>From the founder's VerGateway / PQWard work: trust isn't a slide at the end. It's monitors on every action, evidence for every decision, and post-quantum cryptography on the traffic in between.</p></div>
   <div class="trust-grid">
     <div class="trust-card"><h3>Trust Monitors on live traffic</h3><p>Graders, judges, and probes run continuously on production agents — scoring outputs, flagging drift and policy violations, and feeding failures back into the training loop.</p></div>
     <div class="trust-card"><h3>Evidence &amp; audit trail</h3><p>Every agent action carries its trace: inputs, retrieved knowledge, tool calls, model used, and score. A regulator, auditor, or reviewer can reconstruct <em>why</em> an output was produced.</p></div>
@@ -339,19 +414,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 
 <!-- FIRST WORKLOAD -->
 <section id="workload"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">07 — FIRST WORKLOAD</div><h2>Insurance document<br>extraction &amp; review.</h2><p>We start where the founder works: insurance. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
-  <div class="flow">
-    <div class="flow-row"><b>1 · Documents in</b><p>Claims and policy documents arrive in their real formats — scans, PDFs, forms — inside the customer's perimeter.</p><em>INPUT</em></div>
-    <div class="flow-row"><b>2 · Extract</b><p>The specialist agent extracts structured fields, grounded in the policy knowledge base — not just OCR, but retrieval against the actual policy wording.</p><em>AGENT + KNOWLEDGE</em></div>
-    <div class="flow-row"><b>3 · Review</b><p>A grader checks every extraction against the rubric; a judge annotates the trace. Low-confidence or conflicting items are flagged, not silently passed.</p><em>GRADED</em></div>
-    <div class="flow-row"><b>4 · Human in the loop</b><p>A human reviewer approves, corrects, or rejects. Every correction becomes a graded trace — the next training dataset.</p><em>HUMAN APPROVAL</em></div>
-    <div class="flow-row"><b>5 · Structured output out</b><p>Reviewed, structured output with a full evidence trail: source document, fields, confidence, grader score, and reviewer decision.</p><em>AUDITABLE OUTPUT</em></div>
-  </div>
+  <div class="sec-head"><div class="sec-num">08 — FIRST WORKLOAD</div><h2>Insurance document<br>extraction &amp; review.</h2><p>We start where the founder works: insurance. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
+  <ol class="stepper">
+    <li><span class="s-num">1</span><b>Documents in</b><p>Claims and policy documents arrive in their real formats — scans, PDFs, forms — inside the customer's perimeter.</p><em>INPUT</em></li>
+    <li><span class="s-num">2</span><b>Extract</b><p>The specialist agent extracts structured fields, grounded in the policy knowledge base — not just OCR, but retrieval against the actual policy wording.</p><em>AGENT + KNOWLEDGE</em></li>
+    <li><span class="s-num">3</span><b>Review</b><p>A grader checks every extraction against the rubric; a judge annotates the trace. Low-confidence or conflicting items are flagged, not silently passed.</p><em>GRADED</em></li>
+    <li><span class="s-num">4</span><b>Human in the loop</b><p>A human reviewer approves, corrects, or rejects. Every correction becomes a graded trace — the next training dataset.</p><em>HUMAN APPROVAL</em></li>
+    <li><span class="s-num">5</span><b>Structured output out</b><p>Reviewed, structured output with a full evidence trail: source document, fields, confidence, grader score, and reviewer decision.</p><em>AUDITABLE OUTPUT</em></li>
+  </ol>
 </div></section>
 
 <!-- DIFFERENT -->
-<section id="different" style="background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">08 — HOW WE'RE DIFFERENT</div><h2>Not a clone. A wedge.</h2><p>The category is validated — and contested. This concept competes on the layer a smaller team can actually win: harness + knowledge + trust, on rented infrastructure and open weights.</p></div>
+<section id="different" class="band"><div class="wrap">
+  <div class="sec-head"><div class="sec-num">09 — HOW WE'RE DIFFERENT</div><h2>Not a clone. A wedge.</h2><p>The category is validated — and contested. This concept competes on the layer a smaller team can actually win: harness + knowledge + trust, on rented infrastructure and open weights.</p></div>
   <div class="compare"><table>
     <tr><th style="width:22%"></th><th>Trusted Specific Intelligence</th><th>Salesforce / Glean class</th></tr>
     <tr><td><b>Entry point</b></td><td>Router-first, self-serve entry; public pricing posture</td><td>Inside an existing CRM / search suite</td></tr>
@@ -364,7 +439,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 
 <!-- PLAN -->
 <section id="plan"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">09 — 90-DAY POC PLAN</div><h2>Prove it in 90 days.<br>Design / POC stage.</h2><p>A deliberately narrow build sequence — each phase ends with something demonstrable, and the final deliverable is an audited benchmark report, not a demo video.</p></div>
+  <div class="sec-head"><div class="sec-num">10 — 90-DAY POC PLAN</div><h2>Prove it in 90 days.<br>Design / POC stage.</h2><p>A deliberately narrow build sequence — each phase ends with something demonstrable, and the final deliverable is an audited benchmark report, not a demo video.</p></div>
   <div class="timeline">
     <div class="phase"><div class="days">DAYS 1–30</div><h3>Router POC</h3><ul><li>Router in front of a private open-weight endpoint and frontier APIs</li><li>Per-request routing rules, cost/latency logging, full trace capture</li><li>Trust Monitor v1: grader + judge probes on live traffic</li></ul></div>
     <div class="phase"><div class="days">DAYS 31–60</div><h3>Trace &amp; knowledge engine POC</h3><ul><li>Ingest one customer's document set (Drive / SharePoint / S3) into a curated knowledge base</li><li>Curation pass: concept links, conflict flags, auditable summaries</li><li>Production traces → filtered failure set → first training dataset</li></ul></div>
@@ -375,20 +450,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
 <!-- CTA -->
 <section id="contact" style="padding-top:0"><div class="wrap">
   <div class="cta">
-    <div><h2>Build your first specialist agent with us — as a design partner.</h2><p style="color:var(--ink2)">We're selecting a small number of design partners in regulated industries for the 90-day POC: one job role, one document-heavy workload, your perimeter, your data — and a private model and audited benchmark at the end.</p><p style="color:var(--muted);font-size:14px">No pricing is published yet because there is no product to price — POC scope and terms are agreed directly with design partners. Tell us the workload; we'll tell you honestly whether it's a fit.</p></div>
+    <div><h2>Build your first specialist agent with us — as a design partner.</h2><p style="color:var(--ink2)">We're selecting a small number of design partners in regulated industries for the 90-day POC: one job role, one document-heavy workload, your perimeter, your data — and a private model and audited benchmark at the end.</p><p style="color:var(--muted);font-size:14px">No pricing is published yet because there is no product to price — POC scope and terms are agreed directly with design partners. Tell us the workload; we'll tell you honestly whether it's a fit.</p>
+    <p class="contact-line">Prefer email? Write to <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a> — tell us the workload; we'll tell you honestly whether it's a fit.</p></div>
     <form class="form" id="partnerForm">
       <div><label for="fName">Name</label><input id="fName" required placeholder="Your name"/></div>
       <div><label for="fCompany">Company &amp; industry</label><input id="fCompany" required placeholder="e.g. Regional insurer — claims"/></div>
       <div><label for="fWork">Workload you'd train first</label><select id="fWork"><option>Insurance document extraction &amp; review</option><option>Support agent on our knowledge base</option><option>Coding / internal developer agent</option><option>Another document-heavy review role</option></select></div>
       <div><label for="fMsg">Anything we should know?</label><textarea id="fMsg" placeholder="Data location, perimeter requirements, timeline…"></textarea></div>
       <button class="btn teal" type="submit" style="width:100%">Draft my design-partner enquiry →</button>
-      <p class="form-note" id="formNote">This opens your email app with a pre-filled enquiry — nothing is sent or stored by this page.</p>
+      <p class="form-note" id="formNote">This opens your email app with a pre-filled enquiry addressed to shanker@agentsofproof.com — nothing is sent or stored by this page.</p>
     </form>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span><b style="color:var(--ink)">Trusted Specific Intelligence</b> — a Featur.ai concept. Design &amp; POC stage; no customers or production claims are made here.</span><span>Knowledge in the base · Skill in the weights · Trust on every action</span></div></footer>
+<footer><div class="wrap"><span><b style="color:var(--ink)">Trusted Specific Intelligence</b> (Agents of Proof) — a Featur.ai concept. Design &amp; POC stage; no customers or production claims are made here. Contact: <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a></span><span>Knowledge in the base · Skill in the weights · Trust on every action</span></div></footer>
 
 <script>
 var loopData={
@@ -422,7 +498,7 @@ document.querySelectorAll('.cycle button').forEach(function(b){b.addEventListene
 document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});b.classList.add('active');renderRole(b.dataset.role);});});
 document.querySelectorAll('#lifecycle button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#lifecycle button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');document.getElementById('stepDetail').innerHTML=stepData[b.dataset.step];});});
 document.getElementById('reqType').addEventListener('change',function(e){renderRouter(e.target.value);});
-document.getElementById('partnerForm').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('fName').value,c=document.getElementById('fCompany').value,w=document.getElementById('fWork').value,m=document.getElementById('fMsg').value;var body=encodeURIComponent("Name: "+n+"\nCompany & industry: "+c+"\nFirst workload: "+w+"\n\n"+m);window.location.href="mailto:?subject="+encodeURIComponent("Design partner enquiry — Trusted Specific Intelligence (Featur.ai)")+"&body="+body;document.getElementById('formNote').textContent="Your email app should now open with the enquiry pre-filled. Nothing was sent or stored by this page.";});
+document.getElementById('partnerForm').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('fName').value,c=document.getElementById('fCompany').value,w=document.getElementById('fWork').value,m=document.getElementById('fMsg').value;var body=encodeURIComponent("Name: "+n+"\nCompany & industry: "+c+"\nFirst workload: "+w+"\n\n"+m);window.location.href="mailto:shanker@agentsofproof.com?subject="+encodeURIComponent("Design partner enquiry — Trusted Specific Intelligence (Agents of Proof)")+"&body="+body;document.getElementById('formNote').textContent="Your email app should now open with the enquiry pre-filled and addressed to shanker@agentsofproof.com. Nothing was sent or stored by this page.";});
 renderLoop('train');renderRole('doc');renderRouter('routine');document.getElementById('stepDetail').innerHTML=stepData['submit'];
 </script>
 </body>
