@@ -236,7 +236,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
   <div>
     <div class="eyebrow">FOR REGULATED ENTERPRISES</div>
     <h1>Your agent workforce.<br>Your company knowledge.<br><em>Your private model.</em></h1>
-    <p class="lede">Enterprises already have frontier models. What they don't have are agents trained on <strong>their</strong> tasks, grounded in <strong>their</strong> knowledge — and in insurance, finance, and healthcare, they can't send that data to someone else's cloud to get it.</p>
+    <p class="lede">Enterprises already have frontier models. What they don't have are agents trained on <strong>their</strong> tasks, grounded in <strong>their</strong> knowledge — and in regulated industries like finance and healthcare, they can't send that data to someone else's cloud to get it.</p>
     <p class="lede" style="font-size:16px">Trusted Specific Intelligence closes that gap: a bring-your-own-harness platform that trains specialist agents on your work, builds a curated knowledge base from your systems, and leaves you with a private model you own — inside your perimeter.</p>
     <div class="hero-ctas"><a class="btn teal" href="#architecture">See the architecture</a><a class="btn" href="#plan">See the 90-day POC plan</a></div>
     <p class="hero-note"><strong>Honest stage:</strong> This is a design &amp; proof-of-concept concept under Agents of Proof. No customers, revenue, or production claims are made on this page. The plan below is what we propose to build and prove, with audited benchmarks.</p>
@@ -257,9 +257,9 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
 
 <!-- PROBLEM -->
 <div class="band"><div class="wrap"><div class="problem-grid">
-  <div class="problem-item"><h3>Generic models, specific work</h3><p>A frontier model knows the internet. It doesn't know your claims rubric, your policy wording, or how your reviewers actually decide. Off-the-shelf agents plateau on real company tasks.</p></div>
+  <div class="problem-item"><h3>Generic models, specific work</h3><p>A frontier model knows the internet. It doesn't know your review rubric, your internal document wording, or how your reviewers actually decide. Off-the-shelf agents plateau on real company tasks.</p></div>
   <div class="problem-item"><h3>Knowledge is scattered &amp; stale</h3><p>The answer lives across Drive, SharePoint, Snowflake, tickets, and inboxes — conflicting versions included. Search finds documents; it doesn't resolve which one is true.</p></div>
-  <div class="problem-item"><h3>Regulated data can't just leave</h3><p>For insurers and banks, “upload everything to our cloud and trust us” is a non-starter. Training, traces, and knowledge have to live inside a perimeter the customer controls.</p></div>
+  <div class="problem-item"><h3>Regulated data can't just leave</h3><p>For regulated enterprises, “upload everything to our cloud and trust us” is a non-starter. Training, traces, and knowledge have to live inside a perimeter the customer controls.</p></div>
 </div></div></div>
 
 <!-- ARCHITECTURE -->
@@ -389,7 +389,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
         <p style="color:var(--muted);font-size:14px;margin:8px 0 12px">Closed models (GPT, Claude class) are never trained here — they are only routed to, or used as teachers and judges. Try a request type:</p>
         <label for="reqType" style="font-size:13px;font-weight:600">Request type</label>
         <select id="reqType">
-          <option value="routine">Routine claim document — in-distribution, high volume</option>
+          <option value="routine">Routine case document — in-distribution, high volume</option>
           <option value="sensitive">Document with sensitive PII — must stay in perimeter</option>
           <option value="novel">Novel, out-of-distribution reasoning problem</option>
           <option value="judge">Grading / judging a batch of agent traces</option>
@@ -414,10 +414,10 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
 
 <!-- FIRST WORKLOAD -->
 <section id="workload"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">08 — FIRST WORKLOAD</div><h2>Insurance document<br>extraction &amp; review.</h2><p>We start where the founder works: insurance. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
+  <div class="sec-head"><div class="sec-num">08 — FIRST WORKLOAD</div><h2>One workload,<br>end to end.</h2><p>Document extraction &amp; review for a regulated enterprise. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
   <ol class="stepper">
-    <li><span class="s-num">1</span><b>Documents in</b><p>Claims and policy documents arrive in their real formats — scans, PDFs, forms — inside the customer's perimeter.</p><em>INPUT</em></li>
-    <li><span class="s-num">2</span><b>Extract</b><p>The specialist agent extracts structured fields, grounded in the policy knowledge base — not just OCR, but retrieval against the actual policy wording.</p><em>AGENT + KNOWLEDGE</em></li>
+    <li><span class="s-num">1</span><b>Documents in</b><p>Case documents arrive in their real formats — scans, PDFs, forms — inside the customer's perimeter.</p><em>INPUT</em></li>
+    <li><span class="s-num">2</span><b>Extract</b><p>The specialist agent extracts structured fields, grounded in the company knowledge base — not just OCR, but retrieval against the actual source wording.</p><em>AGENT + KNOWLEDGE</em></li>
     <li><span class="s-num">3</span><b>Review</b><p>A grader checks every extraction against the rubric; a judge annotates the trace. Low-confidence or conflicting items are flagged, not silently passed.</p><em>GRADED</em></li>
     <li><span class="s-num">4</span><b>Human in the loop</b><p>A human reviewer approves, corrects, or rejects. Every correction becomes a graded trace — the next training dataset.</p><em>HUMAN APPROVAL</em></li>
     <li><span class="s-num">5</span><b>Structured output out</b><p>Reviewed, structured output with a full evidence trail: source document, fields, confidence, grader score, and reviewer decision.</p><em>AUDITABLE OUTPUT</em></li>
@@ -443,7 +443,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
   <div class="timeline">
     <div class="phase"><div class="days">DAYS 1–30</div><h3>Router POC</h3><ul><li>Router in front of a private open-weight endpoint and frontier APIs</li><li>Per-request routing rules, cost/latency logging, full trace capture</li><li>Trust Monitor v1: grader + judge probes on live traffic</li></ul></div>
     <div class="phase"><div class="days">DAYS 31–60</div><h3>Trace &amp; knowledge engine POC</h3><ul><li>Ingest one customer's document set (Drive / SharePoint / S3) into a curated knowledge base</li><li>Curation pass: concept links, conflict flags, auditable summaries</li><li>Production traces → filtered failure set → first training dataset</li></ul></div>
-    <div class="phase"><div class="days">DAYS 61–90</div><h3>One specialist model, end-to-end</h3><ul><li>Insurance document reviewer: eval → train (GRPO/SFT) → private deployment</li><li>Human-in-the-loop review wired into the trace loop</li><li><b>Independently audited benchmark report</b> vs. the frontier baseline — published in full</li></ul></div>
+    <div class="phase"><div class="days">DAYS 61–90</div><h3>One specialist model, end-to-end</h3><ul><li>Document reviewer: eval → train (GRPO/SFT) → private deployment</li><li>Human-in-the-loop review wired into the trace loop</li><li><b>Independently audited benchmark report</b> vs. the frontier baseline — published in full</li></ul></div>
   </div>
 </div></section>
 
@@ -454,8 +454,8 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
     <p class="contact-line">Prefer email? Write to <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a> — tell us the workload; we'll tell you honestly whether it's a fit.</p></div>
     <form class="form" id="partnerForm">
       <div><label for="fName">Name</label><input id="fName" required placeholder="Your name"/></div>
-      <div><label for="fCompany">Company &amp; industry</label><input id="fCompany" required placeholder="e.g. Regional insurer — claims"/></div>
-      <div><label for="fWork">Workload you'd train first</label><select id="fWork"><option>Insurance document extraction &amp; review</option><option>Support agent on our knowledge base</option><option>Coding / internal developer agent</option><option>Another document-heavy review role</option></select></div>
+      <div><label for="fCompany">Company &amp; industry</label><input id="fCompany" required placeholder="e.g. Regional bank — document review"/></div>
+      <div><label for="fWork">Workload you'd train first</label><select id="fWork"><option>Document extraction &amp; review</option><option>Support agent on our knowledge base</option><option>Coding / internal developer agent</option><option>Another document-heavy review role</option></select></div>
       <div><label for="fMsg">Anything we should know?</label><textarea id="fMsg" placeholder="Data location, perimeter requirements, timeline…"></textarea></div>
       <button class="btn teal" type="submit" style="width:100%">Draft my design-partner enquiry →</button>
       <p class="form-note" id="formNote">This opens your email app with a pre-filled enquiry addressed to shanker@agentsofproof.com — nothing is sent or stored by this page.</p>
@@ -473,7 +473,7 @@ var loopData={
  improve:{t:"Improve — traces become the next dataset",p:"Production traces — inputs, responses, tool outputs, scores — are downloadable and re-gradable. Filter the failures, add hints, and you have the next training dataset. This is the compounding asset.",b:["Failed and low-confidence traces are the highest-value training data you own","Re-grade old traces when the rubric improves — no need to re-run production","Workflows automate the cycle with human approval gates before deployment"]}
 };
 var roleData={
- doc:{name:"Document Reviewer",desc:"Reads claims and policy documents, extracts structured fields, and reviews them against the policy wording and rubric — flagging what a human must decide.",input:"Policy & claim documents (PDF / scan / form)",env:"Knowledge base retrieval · document store (S3 URI)",grader:"Field-level accuracy vs. rubric + citation to source wording",out:"Structured, reviewed extraction with evidence trail"},
+ doc:{name:"Document Reviewer",desc:"Reads case documents, extracts structured fields, and reviews them against the source wording and rubric — flagging what a human must decide.",input:"Case documents (PDF / scan / form)",env:"Knowledge base retrieval · document store (S3 URI)",grader:"Field-level accuracy vs. rubric + citation to source wording",out:"Structured, reviewed extraction with evidence trail"},
  support:{name:"Support Agent",desc:"Answers from the curated company knowledge base, in the company's voice and policy — and escalates with a full trace when the knowledge runs out.",input:"Customer / internal questions + conversation history",env:"Knowledge base API · ticketing tools",grader:"Correctness vs. curated knowledge + escalation appropriateness",out:"Grounded answer or a clean, trace-backed escalation"},
  code:{name:"Coding Agent",desc:"Works inside the customer's own repos and toolchain via a self-hosted harness — code and tools never leave the perimeter.",input:"Issue / task description + repo context",env:"Self-hosted harness · repo & CI tools (in-perimeter)",grader:"Tests pass + review rubric on the diff",out:"A reviewable change with trace and test evidence"}
 };
