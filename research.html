@@ -9,11 +9,16 @@
 :root{--bg:#f6f7f8;--bg2:#fff;--ink:#101828;--muted:#475467;--accent:#0f766e;--navy:#0c1a2e;--line:#d0d5dd;--serif:ui-serif,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
-.topbar{position:sticky;top:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg2);border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(15,23,42,.08)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--ink)}
 .brandmark{width:34px;height:34px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:19px}
-.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav{display:none;gap:4px;flex-wrap:wrap}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;font-size:22px;line-height:1;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.nav.open{display:flex;flex-direction:column;gap:2px;flex-basis:100%;padding:10px 0 14px}
+.nav.open a{padding:10px 4px}
+@media(min-width:1020px){.nav{display:flex}.menu-btn{display:none}}
+@media(max-width:1019px){.topbar .wrap{flex-wrap:wrap;row-gap:0}}
 .nav a{padding:8px 10px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted)}
 .nav a.cta-link{background:var(--accent);color:#fff}
 .hero{background:linear-gradient(180deg,#0c1a2e,#13233d 58%,#0f766e);color:#fff}
@@ -32,12 +37,12 @@ body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line
 .footer-note{color:var(--muted);font-size:14px}
 </style>
 </head>
-<body>
+<body id="top">
 <header class="topbar">
 <div class="wrap">
 <a class="brand" href="index.html"><span class="brandmark">A</span>Agents of Proof</a>
-<nav class="nav" aria-label="Primary">
-<a href="index.html">Home</a>
+<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open')" aria-label="Primary">
+<a href="index.html">Home</a><a href="index.html#architecture">Architecture</a><a href="index.html#loop">The Loop</a><a href="index.html#workforce">Agent Workforce</a><a href="index.html#knowledge">Company Knowledge</a><a href="index.html#models">Private Models</a><a href="index.html#trust">Trust Layer (VerGateway)</a><a href="index.html#workload">Post-Quantum Grants (PQWard)</a><a href="index.html#plan">90-Day POC</a>
 <a href="blog.html">Blogs</a>
 <a href="research.html">Research</a>
 <a href="index.html#about">About</a>
@@ -75,6 +80,6 @@ body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line
 </div>
 </div></section>
 </main>
-<footer class="site-footer"><div class="wrap"><div><h3>Agents of Proof</h3><p class="footer-note">Trusted Specific Intelligence — an Agents of Proof concept. Design &amp; POC stage; no customers or production claims are made here.</p></div><div><h4>Company</h4><p class="footer-note"><a href="index.html#about">About</a></p><p class="footer-note"><a href="index.html#founder">Founder</a></p><p class="footer-note"><a href="index.html#contact">Contact</a></p></div><div><h4>Resources</h4><p class="footer-note"><a href="blog.html">Blogs</a></p><p class="footer-note"><a href="research.html">Research</a></p><p class="footer-note"><a href="index.html#plan">POC Plan</a></p></div><div><h4>Contact</h4><p class="footer-note"><a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a></p><p class="footer-note">Columbus, Georgia, USA</p></div></div><div class="wrap"><p class="footer-note">© 2027 Agents of Proof LLC. All rights reserved.</p></div></footer>
+<footer class="site-footer"><div class="wrap"><div><h3>Agents of Proof</h3><p class="footer-note">Trusted Specific Intelligence — an Agents of Proof concept. Design &amp; POC stage; no customers or production claims are made here.</p></div><div><h4>Company</h4><p class="footer-note"><a href="index.html#about">About</a></p><p class="footer-note"><a href="index.html#founder">Founder</a></p><p class="footer-note"><a href="index.html#contact">Contact</a> · <a href="#top">Back to top ↑</a></p></div><div><h4>Resources</h4><p class="footer-note"><a href="blog.html">Blogs</a></p><p class="footer-note"><a href="research.html">Research</a></p><p class="footer-note"><a href="index.html#plan">POC Plan</a></p></div><div><h4>Contact</h4><p class="footer-note"><a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a></p><p class="footer-note">Columbus, Georgia, USA</p></div></div><div class="wrap"><p class="footer-note">© 2027 Agents of Proof LLC. All rights reserved.</p></div></footer>
 </body>
 </html>
