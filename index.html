@@ -233,7 +233,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hove
 <body>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="#top"><span class="mark">TSI</span><span><b>Trusted Specific Intelligence</b><span>by Agents of Proof — Concept / POC stage</span></span></a>
-  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open')">
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open');var b=this.previousElementSibling;if(b)b.setAttribute('aria-expanded','false')">
 
 <a
   href="#top">Home</a>

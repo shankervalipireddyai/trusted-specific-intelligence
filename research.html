@@ -41,7 +41,7 @@ body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line
 <header class="topbar">
 <div class="wrap">
 <a class="brand" href="index.html"><span class="brandmark">A</span>Agents of Proof</a>
-<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open')" aria-label="Primary">
+<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open');var b=this.previousElementSibling;if(b)b.setAttribute('aria-expanded','false')" aria-label="Primary">
 <a href="index.html">Home</a><a href="index.html#architecture">Architecture</a><a href="index.html#loop">The Loop</a><a href="index.html#workforce">Agent Workforce</a><a href="index.html#knowledge">Company Knowledge</a><a href="index.html#models">Private Models</a><a href="index.html#trust">Trust Layer (VerGateway)</a><a href="index.html#workload">Post-Quantum Grants (PQWard)</a><a href="index.html#plan">90-Day POC</a>
 <a href="blog.html">Blogs</a>
 <a href="research.html">Research</a>
