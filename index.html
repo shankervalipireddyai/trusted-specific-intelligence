@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
 <meta name="description" content="Trusted Specific Intelligence: a bring-your-own-harness platform that trains specialist agents on your work, builds a curated knowledge base from your systems, and leaves you with a private model you own — inside your perimeter."/>
-<link rel="icon" href="data:,"/>
+<link rel="icon" type="image/png" href="logo-icon.png"/>
 <title>Trusted Specific Intelligence — Agent Workforce & Company Knowledge</title>
 <style>
 :root{
@@ -228,11 +228,13 @@ h2{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.05;
 footer{padding:32px 0 44px;border-top:1px solid var(--line2);color:var(--muted);font-size:13px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 footer a{color:var(--accent);text-decoration:none;font-weight:600} footer a:hover{text-decoration:underline}
+.brandmark-img{width:38px;height:38px;border-radius:9px;display:block;object-fit:cover;transition:transform .7s ease}
+.brand:hover .brandmark-img{transform:rotate(360deg)}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
-  <a class="brand" href="#top"><span class="mark">TSI</span><span><b>Trusted Specific Intelligence</b><span>by Agents of Proof — Concept / POC stage</span></span></a>
+  <a class="brand" href="#top"><img class="brandmark-img" src="logo-icon.png" alt="Agents of Proof logo"><span><b>Trusted Specific Intelligence</b><span>by Agents of Proof — Concept / POC stage</span></span></a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('siteNav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="nav" id="siteNav" onclick="this.classList.remove('open');var b=this.previousElementSibling;if(b)b.setAttribute('aria-expanded','false')">
 
 <a
