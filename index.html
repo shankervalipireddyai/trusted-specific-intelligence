@@ -54,6 +54,7 @@ section{scroll-margin-top:84px}
 .eyebrow::before{content:"";width:22px;height:1px;background:var(--accent);display:inline-block}
 h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,6vw,4.3rem);line-height:.98;letter-spacing:-.02em;margin:16px 0 18px}
 h1 em{font-style:normal;color:#E31837}
+h2 em{font-style:normal;color:var(--accent)}
 .lede{font-size:18px;color:var(--ink2);max-width:620px}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 18px}
 .hero-note{font-size:13px;color:var(--muted);max-width:560px;border-top:1px solid var(--line2);padding-top:14px}
@@ -388,7 +389,7 @@ href="#contact">Contact</a>
 
 <!-- ARCHITECTURE -->
 <section id="architecture"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">01 — ARCHITECTURE</div><h2>One system.<br>Inside your perimeter.</h2><p>Every component below runs where your data already lives. The only thing that ever crosses the boundary is a request you chose to route out — sent as an API call, never as training data.</p></div>
+  <div class="sec-head"><div class="sec-num">01 — ARCHITECTURE</div><h2>One system.<br><em>Inside your perimeter.</em></h2><p>Every component below runs where your data already lives. The only thing that ever crosses the boundary is a request you chose to route out — sent as an API call, never as training data.</p></div>
 
   <div class="arch" role="img" aria-label="Architecture diagram: data sources feed a company knowledge base inside the customer perimeter; the knowledge base trains a private model; an agent workforce retrieves from the knowledge base and sends traces back; a router sends requests to the private model or, by policy, out to frontier APIs; trust monitors and post-quantum cryptography watch all traffic.">
     <div class="arch-out">
@@ -424,7 +425,7 @@ href="#contact">Contact</a>
 
 <!-- LOOP -->
 <section id="loop" class="band"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">02 — THE LOOP</div><h2>Train. Serve. Improve.<br>On your own work.</h2><p>The system gets better because it does your work — every production run becomes graded training data for the next version.</p></div>
+  <div class="sec-head"><div class="sec-num">02 — THE LOOP</div><h2>Train. Serve. Improve.<br><em>On your own work.</em></h2><p>The system gets better because it does your work — every production run becomes graded training data for the next version.</p></div>
   <div class="loop-wrap">
     <div class="loop-visual"><h3>The Specific Intelligence loop</h3><p>Select a phase to see what happens inside it.</p>
       <div class="cycle" role="tablist">
@@ -439,7 +440,7 @@ href="#contact">Contact</a>
 
 <!-- WORKFORCE -->
 <section id="workforce"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">03 — AGENT WORKFORCE</div><h2>One harness + one dataset<br>per job role.</h2><p>Not one generic copilot. A workforce of specialists — each defined by the harness that runs it, the dataset that teaches it, and the grader that judges it. Eval first, then train, then serve.</p></div>
+  <div class="sec-head"><div class="sec-num">03 — AGENT WORKFORCE</div><h2>One harness + one dataset<br><em>per job role.</em></h2><p>Not one generic copilot. A workforce of specialists — each defined by the harness that runs it, the dataset that teaches it, and the grader that judges it. Eval first, then train, then serve.</p></div>
   <div class="tabs" role="tablist">
     <button class="tab active" data-role="doc">Document Reviewer</button>
     <button class="tab" data-role="support">Support Agent</button>
@@ -458,7 +459,7 @@ href="#contact">Contact</a>
 
 <!-- KNOWLEDGE -->
 <section id="knowledge" class="band"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">04 — COMPANY KNOWLEDGE</div><h2>Remember. Refine. Retrieve.</h2><p>Two pipelines, kept distinct: data becomes <em>training tasks</em> for skill, and data becomes <em>knowledge</em> for grounding. This is the knowledge pipeline.</p></div>
+  <div class="sec-head"><div class="sec-num">04 — COMPANY KNOWLEDGE</div><h2><em>Remember. Refine. Retrieve.</em></h2><p>Two pipelines, kept distinct: data becomes <em>training tasks</em> for skill, and data becomes <em>knowledge</em> for grounding. This is the knowledge pipeline.</p></div>
   <div class="pipe">
     <div class="pipe-card"><div class="n">R1</div><h3>Remember</h3><p>Ingest the systems where company knowledge already lives — plus the agent traces your workforce produces every day.</p></div>
     <div class="pipe-card"><div class="n">R2</div><h3>Refine</h3><p>An always-on curation swarm extracts concept links, resolves conflicts between sources, builds indexes, and compresses sources into auditable summaries — “neural cheat sheets” a reviewer can trace back to the original.</p></div>
@@ -470,7 +471,7 @@ href="#contact">Contact</a>
 
 <!-- HARNESS -->
 <section id="harness"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">05 — YOUR FRAMEWORK</div><h2>Bring your own harness.</h2><p>Your framework <em>is</em> a harness: the code that runs an agent on a task and scores it. Keep your agent code, tools, and prompts — plug into training and serving through one lifecycle.</p></div>
+  <div class="sec-head"><div class="sec-num">05 — YOUR FRAMEWORK</div><h2><em>Bring your own harness.</em></h2><p>Your framework <em>is</em> a harness: the code that runs an agent on a task and scores it. Keep your agent code, tools, and prompts — plug into training and serving through one lifecycle.</p></div>
   <div class="harness-grid">
     <div>
       <div class="lifecycle" id="lifecycle">
@@ -493,7 +494,7 @@ href="#contact">Contact</a>
 
 <!-- MODELS -->
 <section id="models" class="band"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">06 — PRIVATE MODELS FROM OPEN WEIGHTS</div><h2>Open weights in.<br>A private model you own, out.</h2><p>You never pretrain, and you never train a closed model. You pick an open-weight base and post-train it on your private data, inside your perimeter.</p></div>
+  <div class="sec-head"><div class="sec-num">06 — PRIVATE MODELS FROM OPEN WEIGHTS</div><h2>Open weights in.<br><em>A private model you own, out.</em></h2><p>You never pretrain, and you never train a closed model. You pick an open-weight base and post-train it on your private data, inside your perimeter.</p></div>
   <div class="model-grid">
     <div>
       <b style="font-size:14px">Start from an open-weight base</b>
@@ -527,7 +528,7 @@ href="#contact">Contact</a>
 
 <!-- TRUST -->
 <section id="trust" class="trust"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">07 — TRUST LAYER · THE DIFFERENTIATOR</div><h2>Built for buyers who<br>have to prove it.</h2><p>From the founder's VerGateway / PQWard work: trust isn't a slide at the end. It's monitors on every action, evidence for every decision, and post-quantum cryptography on the traffic in between.</p></div>
+  <div class="sec-head"><div class="sec-num">07 — TRUST LAYER · THE DIFFERENTIATOR</div><h2>Built for buyers who<br><em>have to prove it.</em></h2><p>From the founder's VerGateway / PQWard work: trust isn't a slide at the end. It's monitors on every action, evidence for every decision, and post-quantum cryptography on the traffic in between.</p></div>
   <div class="trust-grid">
     <div class="trust-card"><h3>Trust Monitors on live traffic</h3><p>Graders, judges, and probes run continuously on production agents — scoring outputs, flagging drift and policy violations, and feeding failures back into the training loop.</p></div>
     <div class="trust-card"><h3>Evidence &amp; audit trail</h3><p>Every agent action carries its trace: inputs, retrieved knowledge, tool calls, model used, and score. A regulator, auditor, or reviewer can reconstruct <em>why</em> an output was produced.</p></div>
@@ -538,7 +539,7 @@ href="#contact">Contact</a>
 
 <!-- FIRST WORKLOAD -->
 <section id="workload"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">08 — FIRST WORKLOAD</div><h2>One workload,<br>end to end.</h2><p>Document extraction &amp; review for a regulated enterprise. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
+  <div class="sec-head"><div class="sec-num">08 — FIRST WORKLOAD</div><h2>One workload,<br><em>end to end.</em></h2><p>Document extraction &amp; review for a regulated enterprise. One narrow, measurable workload — proven end-to-end before anything broader is claimed.</p></div>
   <ol class="stepper">
     <li><span class="s-num">1</span><b>Documents in</b><p>Case documents arrive in their real formats — scans, PDFs, forms — inside the customer's perimeter.</p><em>INPUT</em></li>
     <li><span class="s-num">2</span><b>Extract</b><p>The specialist agent extracts structured fields, grounded in the company knowledge base — not just OCR, but retrieval against the actual source wording.</p><em>AGENT + KNOWLEDGE</em></li>
@@ -550,7 +551,7 @@ href="#contact">Contact</a>
 
 <!-- DIFFERENT -->
 <section id="different" class="band"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">09 — HOW WE'RE DIFFERENT</div><h2>Not a clone. A wedge.</h2><p>The category is validated — and contested. This concept competes on the layer a smaller team can actually win: harness + knowledge + trust, on rented infrastructure and open weights.</p></div>
+  <div class="sec-head"><div class="sec-num">09 — HOW WE'RE DIFFERENT</div><h2><em>Not a clone. A wedge.</em></h2><p>The category is validated — and contested. This concept competes on the layer a smaller team can actually win: harness + knowledge + trust, on rented infrastructure and open weights.</p></div>
   <div class="compare"><table>
     <tr><th style="width:22%"></th><th>Trusted Specific Intelligence</th><th>Salesforce / Glean class</th></tr>
     <tr><td><b>Entry point</b></td><td>Router-first, self-serve entry; public pricing posture</td><td>Inside an existing CRM / search suite</td></tr>
@@ -563,7 +564,7 @@ href="#contact">Contact</a>
 
 <!-- PLAN -->
 <section id="plan"><div class="wrap">
-  <div class="sec-head"><div class="sec-num">10 — 90-DAY POC PLAN</div><h2>Prove it in 90 days.<br>Design / POC stage.</h2><p>Planned launch: June 15, 2027 — Our first engagement: a 90-day design-partner POC.</p><p>A deliberately narrow build sequence — each phase ends with something demonstrable, and the final deliverable is an audited benchmark report, not a demo video.</p></div>
+  <div class="sec-head"><div class="sec-num">10 — 90-DAY POC PLAN</div><h2>Prove it in 90 days.<br><em>Design / POC stage.</em></h2><p>Planned launch: June 15, 2027 — Our first engagement: a 90-day design-partner POC.</p><p>A deliberately narrow build sequence — each phase ends with something demonstrable, and the final deliverable is an audited benchmark report, not a demo video.</p></div>
   <div class="timeline">
     <div class="phase"><div class="days">DAYS 1–30</div><h3>Router POC</h3><ul><li>Router in front of a private open-weight endpoint and frontier APIs</li><li>Per-request routing rules, cost/latency logging, full trace capture</li><li>Trust Monitor v1: grader + judge probes on live traffic</li></ul></div>
     <div class="phase"><div class="days">DAYS 31–60</div><h3>Trace &amp; knowledge engine POC</h3><ul><li>Ingest one customer's document set (Drive / SharePoint / S3) into a curated knowledge base</li><li>Curation pass: concept links, conflict flags, auditable summaries</li><li>Production traces → filtered failure set → first training dataset</li></ul></div>
@@ -571,11 +572,11 @@ href="#contact">Contact</a>
   </div>
 </div></section>
 
-<section id="founder"><div class="wrap"><h2>Founder</h2><p><b>Shanker Valipireddy</b> — Founder of Agents of Proof LLC, founded December 6, 2024, sole founder. Architect / Associate Director, AI/ML &amp; Agentic AI, with 20+ years in software, data and AI.</p><p>Agents of Proof is in design and POC stage. Contact: <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a></p></div></section>
+<section id="founder"><div class="wrap"><h2><em>Founder</em></h2><p><b>Shanker Valipireddy</b> — Founder of Agents of Proof LLC, founded December 6, 2024, sole founder. Architect / Associate Director, AI/ML &amp; Agentic AI, with 20+ years in software, data and AI.</p><p>Agents of Proof is in design and POC stage. Contact: <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a></p></div></section>
 <!-- CTA -->
 <section id="contact" style="padding-top:0"><div class="wrap">
   <div class="cta">
-    <div><h2>Build your first specialist agent with us — as a design partner.</h2><p style="color:var(--ink2)">Planned launch: June 15, 2027 — our first engagement is a 90-day design-partner POC. We're selecting a small number of design partners in regulated industries for the 90-day POC: one job role, one document-heavy workload, your perimeter, your data — and a private model and audited benchmark at the end.</p><p style="color:var(--muted);font-size:14px">No pricing is published yet because there is no product to price — POC scope and terms are agreed directly with design partners. Tell us the workload; we'll tell you honestly whether it's a fit.</p>
+    <div><h2>Build your first specialist agent with us — <em>as a design partner.</em></h2><p style="color:var(--ink2)">Planned launch: June 15, 2027 — our first engagement is a 90-day design-partner POC. We're selecting a small number of design partners in regulated industries for the 90-day POC: one job role, one document-heavy workload, your perimeter, your data — and a private model and audited benchmark at the end.</p><p style="color:var(--muted);font-size:14px">No pricing is published yet because there is no product to price — POC scope and terms are agreed directly with design partners. Tell us the workload; we'll tell you honestly whether it's a fit.</p>
     <p class="contact-line">Prefer email? Write to <a href="mailto:shanker@agentsofproof.com">shanker@agentsofproof.com</a> — tell us the workload; we'll tell you honestly whether it's a fit.</p></div>
     <form class="form" id="partnerForm">
       <div><label for="fName">Name</label><input id="fName" required placeholder="Your name"/></div>
